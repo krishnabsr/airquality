@@ -1,0 +1,15 @@
+{
+  "name": "airquality",
+  "version": "1.0.0",
+  "description": "air qaulity api ",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "sivaramakrishna",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "express": "^5.1.0"
+  }
+}
